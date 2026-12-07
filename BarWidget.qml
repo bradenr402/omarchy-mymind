@@ -14,8 +14,10 @@ BarWidget {
 
   readonly property string pluginId: "bradenr402.mymind"
 
-  implicitWidth: button.implicitWidth
-  implicitHeight: button.implicitHeight
+  // The bar sets the cross axis: the width on a left/right bar, and the height
+  // on a top/bottom bar. The button sets the other axis (one icon slot).
+  implicitWidth: root.vertical ? root.barSize : button.implicitWidth
+  implicitHeight: root.vertical ? button.implicitHeight : root.barSize
 
   function summon(mode) {
     if (!root.bar) return
