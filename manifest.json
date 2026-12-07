@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "bradenr402.mymind",
   "name": "mymind",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": "Braden Roth",
   "license": "MIT",
   "description": "Save your clipboard, notes and links to mymind with a keystroke, and search your mind with keyword or semantic search",
